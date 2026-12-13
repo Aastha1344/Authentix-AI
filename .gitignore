@@ -1,0 +1,46 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# Hugging Face and downloaded models
+.cache/
+huggingface/
+models/
+
+# Build files
+dist/
+build/
+node_modules/
+.ipynb_checkpoints/
+
+# Dataset files (kept locally, not uploaded)
+backend/dataset/*.csv
+# Unused frontend assets
+frontend/images/
+
+# Empty or unused test files
+backend/test_claims.json
+backend/test_detector.py

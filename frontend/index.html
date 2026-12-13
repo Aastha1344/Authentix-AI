@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Authentix AI - Fake News Detection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-animation"></div>
+  <div class="background-shapes">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="heading-container">
+  <div class="newspaper-bg"></div>
+  <h1 id="mainHeading">Authentix AI</h1>
+</div>
+      <p class="tagline">Explainable Fake News & Misinformation Detection System</p>
+      <p class="subtext">
+        Analyze headlines, claims, and viral messages with an intelligent credibility engine.
+      </p>
+      <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="analyzer-card">
+      <h2>Analyze News Content</h2>
+      <p class="section-text">
+        Paste any suspicious headline, article excerpt, or viral message below.
+      </p>
+
+      <textarea
+        id="newsInput"
+        placeholder="Enter a news headline, social media claim, or article snippet here..."
+      ></textarea>
+
+      <button onclick="analyzeNews()">Analyze Now</button>
+      <div id="loader" class="loader hidden"></div>
+    </section>
+
+    <section class="result-card" id="resultCard">
+      <h2>Analysis Result</h2>
+
+      <div class="result-grid">
+  <div class="result-box">
+    <h3>Verdict</h3>
+    <p id="verdict">-</p>
+  </div>
+
+  <div class="result-box">
+    <h3>Confidence</h3>
+    <p id="confidence">-</p>
+  </div>
+
+  <div class="result-box">
+    <h3>Category</h3>
+    <p id="category">-</p>
+  </div>
+</div>
+      <div class="result-box full">
+        <h3>Explanation</h3>
+        <p id="explanation">Your AI-generated explanation will appear here.</p>
+      </div>
+
+      <div class="result-box full">
+        <h3>Key Claims</h3>
+        <ul id="claimsList">
+          <li>No claims analyzed yet.</li>
+        </ul>
+      </div>
+      <div class="result-box full">
+  <h3>Source & Verification Details</h3>
+  <div id="sourcesBox">
+    <p>No sources available yet.</p>
+  </div>
+</div>
+      <div class="action-buttons">
+  <button class="secondary-btn" onclick="copyReport()">Copy Report</button>
+  <button class="secondary-btn" onclick="downloadReport()">Download Report</button>
+</div>
+    </section>
+  </main>
+  <section class="history-section">
+  <div class="history-card">
+    <h2>Recent History</h2>
+    <p class="section-text">Your most recent analyzed inputs will appear here.</p>
+    <ul id="historyList">
+      <li>No recent history yet.</li>
+    </ul>
+  </div>
+</section>
+ <script src="script.js"></script>
+</body>
+</html>
